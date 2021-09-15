@@ -17,22 +17,13 @@ D3 is a fast and accurate tool for computing **D**NA **D**ensity and **D**istanc
   python D3.py map test_result/den_dtp/den_dtp test_data/hg19_diplo_20k.window.bed test_result/test_map
   python D3.py ave test_map.txt test_ave.txt
   ```
- ![test_map_sta](https://user-images.githubusercontent.com/37327473/133371032-8a9061b8-c91f-4b9b-a143-a850fcafa32f.png)
-
 ## Marker Enrichment
-D3.py marks indexes and concatenates the markers.
-D3.py enrich plotted the enrichments of markers individually.
-D3.py hiera ranks the matrix bins (states) by hierarchy cluster.
+**D3.py marks** indexes and concatenates the markers.    
+**D3.py enrich** plotted the enrichments of markers individually.    
+**D3.py hiera** ranks the matrix bins (states) by hierarchy cluster.    
 ```
 python D3.py marks test_data/marks/ test_data/hg19_diplo_20k.window.bed test_mark.mark.txt
 mkdir mark_enrich
 python D3.py enrich test_map.txt test_mark.mark.txt mark_enrich/gm12878
 python D3.py hiera test_map.txt test_mark.mark.txt test_hiera
 ```
-Markers Enrichments:
-[gm12878_1-Active-Promoter_histplot.pdf](https://github.com/cyz0315/D3/files/7166776/gm12878_1-Active-Promoter_histplot.pdf)
-[gm12878_13-Heterochrom_histplot.pdf](https://github.com/cyz0315/D3/files/7166777/gm12878_13-Heterochrom_histplot.pdf)
-
-Hierarchy cluster:
-[test_hiera_value_hierarchy.pdf](https://github.com/cyz0315/D3/files/7166779/test_hiera_value_hierarchy.pdf)
-[test_hiera_hierarchy_hist.pdf](https://github.com/cyz0315/D3/files/7166780/test_hiera_hierarchy_hist.pdf)
