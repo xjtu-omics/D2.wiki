@@ -16,11 +16,11 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
     -w Bool         If write to log. default: 0.
   ```
 # Construct Density-DisTP Matrix
-**D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below. D3 sta takes a directory of all related den_dtp files as input.
+**D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below. D3 sta takes a directory of all related den_dtp files as input. It outputs the ranges to terminal, and also a scatter plot delineating the distributions.
 ```
 python D3.py sta <den_dtp_dir> <index_file> <out_file>
 ```   
-**D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).    
+**D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states). D3 map takes the same input as ave.   
 ```
 python D3.py map [options] <den_dtp_dir> <index_file> <out_file>
 ```
