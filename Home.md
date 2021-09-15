@@ -22,8 +22,7 @@ D3 is a fast and accurate tool for computing **D**NA **D**ensity and **D**istanc
 **D3.py enrich** plotted the enrichments of markers individually.    
 **D3.py hiera** ranks the matrix bins (states) by hierarchy cluster.    
 ```
-python D3.py marks test_data/marks/ test_data/hg19_diplo_20k.window.bed test_mark.mark.txt
-mkdir mark_enrich
-python D3.py enrich test_map.txt test_mark.mark.txt mark_enrich/gm12878
-python D3.py hiera test_map.txt test_mark.mark.txt test_hiera
+python D3.py marks <mark_dir> <index_file> <out_file>
+python D3.py enrich <hist_file> <mark_idx_file> <output>
+python D3.py hiera <hist_file> <mark_idx_file> <output>
 ```
