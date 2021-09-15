@@ -1,1 +1,23 @@
-# Compute Density and DisTP
+# Compute DNA Density and DisTP
+**D3.py D3** and **D3.py D3s** compute the **DNA density and DisTP**.
+  ```
+  python D3.py D3 [options] <3dg_file> <index_file> <output>
+  python D3.py D3s [options] <3dg_dir> <index_file> <out_dir>
+  ```
+# Construct Density-DisTP Matrix
+**D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below.    
+**D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).    
+**D3.py ave** computes the **average and standard deviation (sd)** of density and DisTP.
+  ```
+  python D3.py sta <den_dtp_dir> <index_file> <out_file>
+  python D3.py map [options] <den_dtp_dir> <index_file> <out_file>
+  python D3.py ave [options] <hist_file> <out_file>
+  ```
+# Marker Enrichment
+**D3.py marks** indexes and concatenates the markers.    
+**D3.py enrich** plotted the enrichments of markers individually.    
+**D3.py hiera** ranks the matrix bins (states) by hierarchy cluster.    
+```
+python D3.py marks <mark_dir> <index_file> <out_file>
+python D3.py enrich <hist_file> <mark_idx_file> <output>
+python D3.py hiera <hist_file> <mark_idx_file> <output>
