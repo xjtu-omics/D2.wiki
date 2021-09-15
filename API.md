@@ -1,8 +1,11 @@
 # Compute DNA Density and DisTP
-**D3.py D3** and **D3.py D3s** compute the **DNA density and DisTP**.
+## D3.py D3
+**D3.py D3** compute the **DNA density and DisTP** of a single 3dg file.
   ```
   python D3.py D3 [options] <3dg_file> <index_file> <output>
-  python D3.py D3s [options] <3dg_dir> <index_file> <out_dir>
+  Options:
+    -d Bool         If is debug model. default: 0.
+    -w Bool         If write to log. default: 0.
   ```
 # Construct Density-DisTP Matrix
 **D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below.    
