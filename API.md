@@ -22,7 +22,7 @@ D3 sta takes a directory of all related den_dtp files as input. It outputs the r
 python D3.py sta <den_dtp_dir> <index_file> <out_file>
 ```   
 **D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).    
-D3 map takes the same input as **ave**. It outputs a 
+D3 map takes the same input as **ave**. It outputs a hist formatted file storing the probability of genomic bins appearing at states. This probability showed 
 ```
 python D3.py map [options] <den_dtp_dir> <index_file> <out_file>
 ```
