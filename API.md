@@ -25,6 +25,12 @@ python D3.py sta <den_dtp_dir> <index_file> <out_file>
 D3 map takes the same input as **ave**. It outputs a hist formatted file storing the probability of genomic bins appearing at states. This probability showed 
 ```
 python D3.py map [options] <den_dtp_dir> <index_file> <out_file>
+Options:
+  -n Int         Bin number. default: 15.
+  -ei Float      Density min. default: 1.
+  -ea Float      Density max. default: 3.2.
+  -ti Float      DisTP min. default: 1.21.
+  -ta Float      DisTP max. default: 16.
 ```
 **D3.py ave** computes the **average and standard deviation (sd)** of density and DisTP.
 ```
