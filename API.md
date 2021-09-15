@@ -1,14 +1,14 @@
 This page tells the basic usage of all D3 scripts. Notworthy, Output parameter in all APIs wanted a output prefix, while Out_file wanted a complete file name, including the file extension.
 # Compute DNA Density and DisTP
 ## D3
-**D3.py D3** compute the **DNA density and DisTP** of a **single** 3dg file.
+**D3.py D3** compute the **DNA density and DisTP** of a **single** 3dg file. This scripts will output a bed-like file storing density and DisTP, and also a serials of scatter plots for manaully checking.
   ```
   python D3.py D3 [options] <3dg_file> <index_file> <output>
   Options:
     -d Bool         If is debug model. default: 0.
     -w Bool         If write to log. default: 0.
   ```
-**D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory.
+**D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically.
   ```
   python D3.py D3 [options] <3dg_dir> <index_file> <output>
   Options:
