@@ -1,4 +1,4 @@
-This page tells the basic usage of all D3 scripts. Notworthy, Output parameter in all API wanted a output prefix, while Out_file wanted a complete file name, including the file extension.
+This page tells the basic usage of all D3 scripts. Notworthy, Output parameter in all APIs wanted a output prefix, while Out_file wanted a complete file name, including the file extension.
 # Compute DNA Density and DisTP
 ## D3
 **D3.py D3** compute the **DNA density and DisTP** of a single 3dg file.
