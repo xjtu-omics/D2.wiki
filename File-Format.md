@@ -4,5 +4,5 @@
 ## Genetic Marker File
 
 # Output File Format
-## den_dtp.txt
-## hist.txt
+## den_dtp
+## hist
