@@ -8,7 +8,7 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
     -d Bool         If is debug model. default: 0.
     -w Bool         If write to log. default: 0.
   ```
-**D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically.
+**D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically. The output is simialr with **D3**.
   ```
   python D3.py D3 [options] <3dg_dir> <index_file> <output>
   Options:
