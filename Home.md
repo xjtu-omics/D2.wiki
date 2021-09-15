@@ -5,8 +5,8 @@ D3 is a fast and accurate tool for computing **D**NA **D**ensity and **D**istanc
 ## Compute DNA Density and DisTP
 D3.py D3 and D3.py D3s compute the DNA density and DisTP.
   ```
-  python D3.py D3 
-  python D3.py D3s test_data/dg_files test_data/hg19_diplo_20k.window.bed test_result/den_dtp
+  python D3.py D3 [options] <3dg_file> <index_file> <output>
+  python D3.py D3s [options] <3dg_dir> <index_file> <out_dir>
   ```
 ## Construct Density-DisTP Matrix
 D3.py sta gives the density and DisTP ranges, and a scatter plot as below.
