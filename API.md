@@ -8,7 +8,7 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
     -d Bool         If is debug model. default: 0.
     -w Bool         If write to log. default: 0.
   ```
-**D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically. The output is simialr with **D3**.
+**D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically. The output is simialr with **D3**, except a directory containing all the computed results for further analysis.
   ```
   python D3.py D3 [options] <3dg_dir> <index_file> <output>
   Options:
@@ -16,18 +16,18 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
     -w Bool         If write to log. default: 0.
   ```
 # Construct Density-DisTP Matrix
-**D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below. 
-  ```
-  python D3.py sta <den_dtp_dir> <index_file> <out_file>
+**D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below. D3 
+```
+python D3.py sta <den_dtp_dir> <index_file> <out_file>
 ```   
 **D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).    
 ```
-  python D3.py map [options] <den_dtp_dir> <index_file> <out_file>
+python D3.py map [options] <den_dtp_dir> <index_file> <out_file>
 ```
 **D3.py ave** computes the **average and standard deviation (sd)** of density and DisTP.
 ```
-  python D3.py ave [options] <hist_file> <out_file>
-  ```
+python D3.py ave [options] <hist_file> <out_file>
+```
 # Marker Enrichment
 **D3.py marks** indexes and concatenates the markers.    
 **D3.py enrich** plotted the enrichments of markers individually.    
