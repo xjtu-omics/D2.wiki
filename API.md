@@ -1,5 +1,5 @@
 # Compute DNA Density and DisTP
-## D3.py D3
+## D3
 **D3.py D3** compute the **DNA density and DisTP** of a single 3dg file.
   ```
   python D3.py D3 [options] <3dg_file> <index_file> <output>
