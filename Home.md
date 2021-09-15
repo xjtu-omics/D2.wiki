@@ -9,8 +9,8 @@ D3 is a fast and accurate tool for computing **D**NA **D**ensity and **D**istanc
   python D3.py D3s [options] <3dg_dir> <index_file> <out_dir>
   ```
 ## Construct Density-DisTP Matrix
-**D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below.\n
-**D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).\n
+**D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below.    
+**D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).    
 **D3.py ave** computes the **average and standard deviation (sd)** of density and DisTP.
   ```
   python D3.py sta test_result/den_dtp/den_dtp test_data/hg19_diplo_20k.window.bed test_result/test_map_sta
