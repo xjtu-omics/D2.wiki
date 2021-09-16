@@ -39,9 +39,14 @@ Options:
 ```
 # Marker Enrichment
 **D3.py marks** indexes and concatenates the markers.    
-**D3.py enrich** plotted the enrichments of markers individually.    
-**D3.py hiera** ranks the matrix bins (states) by hierarchy cluster.    
 ```
 python D3.py marks <mark_dir> <index_file> <out_file>
+```
+**D3.py enrich** plotted the enrichments of markers individually.    
+```
 python D3.py enrich <hist_file> <mark_idx_file> <output>
+```
+**D3.py hiera** ranks the matrix bins (states) by hierarchy cluster.    
+```
 python D3.py hiera <hist_file> <mark_idx_file> <output>
+```
