@@ -28,3 +28,4 @@ chr start end index is_valid x_loc y_loc z_loc density DisTP
 ```
 **chr** is the chromosome. **start, end** is the genomic position. **is_valid** denoted if the bin is valid, same as inputted is_valid. **x_loc, y_loc, z_loc** is the spatial index for bin (see Methods from paper).
 ## hist
+After [D3 map](https://github.com/xjtu-omics/D3/wiki/API#map)
