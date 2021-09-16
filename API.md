@@ -9,7 +9,7 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
     -w Bool         If write to log. default: 0.
   ```
 ## D3s
-**D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically. The output is simialr with **D3**, except a directory containing all the computed den_dtp files for further analysis.
+**D3.py D3s** compute the **DNA density and DisTP** of **multiple** [3dg files](https://github.com/xjtu-omics/D3/wiki/File-Format#3dg-file), considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically. The output is simialr with **D3**, except a directory containing all the computed [den_dtp files](https://github.com/xjtu-omics/D3/wiki/File-Format#den_dtp) for further analysis.
   ```
   python D3.py D3 [options] <3dg_dir> <index_file> <output>
   Options:
@@ -19,13 +19,13 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
 # Construct Density-DisTP Matrix
 ## sta
 **D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below.    
-D3 sta takes a directory of all related den_dtp files as input. It outputs the ranges to terminal, and also a scatter plot delineating the distributions.
+D3 sta takes a directory of all related [den_dtp files](https://github.com/xjtu-omics/D3/wiki/File-Format#den_dtp) as input. It outputs the ranges to terminal, and also a scatter plot delineating the distributions.
 ```
 python D3.py sta <den_dtp_dir> <index_file> <out_file>
 ```
 ## map
 **D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).    
-D3 map takes the same input as **ave**. It outputs a hist formatted file storing the probability of genomic bins appearing at states. This probability of a genomic bin showed how many cells appeared at the physical state. Noteworthy, the default ranges here are choosed based on 16 diploid cell types. It should work well among human and mouse diploid cells.
+D3 map takes the same input as **ave**. It outputs a [hist formatted file](https://github.com/xjtu-omics/D3/wiki/File-Format#hist) storing the probability of genomic bins appearing at states. This probability of a genomic bin showed how many cells appeared at the physical state. Noteworthy, the default ranges here are choosed based on 16 diploid cell types. It should work well among human and mouse diploid cells.
 ```
 python D3.py map [options] <den_dtp_dir> <index_file> <out_file>
 Options:
@@ -44,7 +44,7 @@ Options:
 ```
 # Marker Enrichment
 ## marks
-**D3.py marks** indexes and concatenates the markers. Markers should be in type of **bed file**. Please put all the interested markers in the **mark_dir** directory. Make sure **the markers genome is same as index_file**. The out_file will be a concatenated files of all the inputted markers.
+**D3.py marks** indexes and concatenates the markers. Markers should be in type of [bed file](https://github.com/xjtu-omics/D3/wiki/File-Format#marker-file). Please put all the interested markers in the **mark_dir** directory. Make sure **the markers genome is same as index_file**. The out_file will be a concatenated files of all the inputted markers.
 ```
 python D3.py marks <mark_dir> <index_file> <out_file>
 ```
