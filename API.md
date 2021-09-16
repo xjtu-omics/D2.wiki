@@ -42,11 +42,11 @@ Options:
 ```
 python D3.py marks <mark_dir> <index_file> <out_file>
 ```
-**D3.py enrich** plotted the enrichments of markers individually.    
+**D3.py enrich** plotted the enrichments of markers **individually**. It will output every enrichment in figures into output.
 ```
 python D3.py enrich <hist_file> <mark_idx_file> <output>
 ```
-**D3.py hiera** ranks the matrix bins (states) by hierarchy cluster.    
+**D3.py hiera** ranks the matrix bins (states) by **hierarchy cluster**. It will output three figures, the hierarchy result, the ranks at density-DisTP matrix and a cluster at density-DisTP matrix of four clusters. Nonetheless, 
 ```
 python D3.py hiera <hist_file> <mark_idx_file> <output>
 ```
