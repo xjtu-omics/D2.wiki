@@ -31,9 +31,11 @@ Options:
   -ti Float      DisTP min. default: 1.21
   -ta Float      DisTP max. default: 16
 ```
-**D3.py ave** computes the **average and standard deviation (sd)** of density and DisTP.
+**D3.py ave** computes the **average and standard deviation (sd)** of density and DisTP. The average could represent all the cells from one cell type. The sd could show the stachosity. If -f is assigned, a scatter plot of average and sd will be outputted to figure out.
 ```
 python D3.py ave [options] <hist_file> <out_file>
+Options:
+  -f STR         Figure output. default: None.
 ```
 # Marker Enrichment
 **D3.py marks** indexes and concatenates the markers.    
