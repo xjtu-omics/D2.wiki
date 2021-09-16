@@ -15,7 +15,11 @@ chr start end index
 bedtools makewindows -g REF/GENOME/PATH -w RESOLUTION | awk -v OFS="\t" 'BEGIN{i=0}{print $1, $2, $3, i; i+=1}' > OUT_FILE
 ```
 ## Marker File
-
+Marker file is bed files denoting the markers enrichment at genome. Here we recommende to use the fold change over control file, for it preserving the enrichment information of the whole genome. The file is a noremal bed file format (separated by \t), as follow
+```
+chr start end value
+```
+**chr** is the chromosome. **start, end** is the genomic position. **value** is the enrichment.
 # Output File Format
 ## den_dtp
 ## hist
