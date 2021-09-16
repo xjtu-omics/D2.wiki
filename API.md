@@ -35,6 +35,7 @@ Options:
   -ti Float      DisTP min. default: 1.21
   -ta Float      DisTP max. default: 16
 ```
+## ave
 **D3.py ave** computes the **average and standard deviation (sd)** of density and DisTP. The average could represent all the cells from one cell type. The sd could show the stachosity. If -f is assigned, a scatter plot of average and sd will be outputted to figure out.
 ```
 python D3.py ave [options] <hist_file> <out_file>
@@ -42,10 +43,12 @@ Options:
   -f STR         Figure output. default: None.
 ```
 # Marker Enrichment
+## marks
 **D3.py marks** indexes and concatenates the markers. Markers should be in type of **bed file**. Please put all the interested markers in the **mark_dir** directory. Make sure **the markers genome is same as index_file**. The out_file will be a concatenated files of all the inputted markers.
 ```
 python D3.py marks <mark_dir> <index_file> <out_file>
 ```
+## enrich
 **D3.py enrich** plotted the enrichments of markers **individually**. It will output every enrichment in figures into output.
 ```
 python D3.py enrich [options] <hist_file> <mark_idx_file> <output>
@@ -53,6 +56,7 @@ Options:
   -t Str         Tissue name. default: empty 
   -v Float       Vmax and Vmin. default: 1.5
 ```
+## hiera
 **D3.py hiera** ranks the matrix bins (states) by **hierarchy cluster**. It will output three figures, the hierarchy result, the ranks at density-DisTP matrix and a cluster at density-DisTP matrix of four clusters. Nonetheless, the rank here sometimes is flipped. Use -f to flip it back.
 ```
 python D3.py hiera [options] <hist_file> <mark_idx_file> <output>
