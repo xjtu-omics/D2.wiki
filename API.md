@@ -1,5 +1,6 @@
 This page tells the basic usage of all D3 scripts. Notworthy, Output parameter in all APIs wanted a output prefix, while Out_file wanted a complete file name, including the file extension.
 # Compute DNA Density and DisTP
+## D3
 **D3.py D3** compute the **DNA density and DisTP** of a **single** 3dg file. This scripts will output a bed-like file (den_dtp file) storing density and DisTP, and also a serials of scatter plots for manaully checking.
   ```
   python D3.py D3 [options] <3dg_file> <index_file> <output>
@@ -7,6 +8,7 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
     -d Bool         If is debug model. default: 0.
     -w Bool         If write to log. default: 0.
   ```
+## D3s
 **D3.py D3s** compute the **DNA density and DisTP** of **multiple** 3dg files, considering that one researcher always deals with multiple cells. To use it, please first put all related 3dg files in one directory and name each cell by its cell name. The script will find the files automatically. The output is simialr with **D3**, except a directory containing all the computed den_dtp files for further analysis.
   ```
   python D3.py D3 [options] <3dg_dir> <index_file> <output>
@@ -15,11 +17,13 @@ This page tells the basic usage of all D3 scripts. Notworthy, Output parameter i
     -w Bool         If write to log. default: 0.
   ```
 # Construct Density-DisTP Matrix
+## sta
 **D3.py sta** gives the density and DisTP **ranges**, and a scatter plot as below.    
 D3 sta takes a directory of all related den_dtp files as input. It outputs the ranges to terminal, and also a scatter plot delineating the distributions.
 ```
 python D3.py sta <den_dtp_dir> <index_file> <out_file>
-```   
+```
+## map
 **D3.py map** puts the bins on **density-DisTP matrix**, and stores the probability of genomic bins appearing at matrix bins (states).    
 D3 map takes the same input as **ave**. It outputs a hist formatted file storing the probability of genomic bins appearing at states. This probability of a genomic bin showed how many cells appeared at the physical state. Noteworthy, the default ranges here are choosed based on 16 diploid cell types. It should work well among human and mouse diploid cells.
 ```
