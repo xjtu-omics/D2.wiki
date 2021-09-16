@@ -22,4 +22,8 @@ chr start end value
 **chr** is the chromosome. **start, end** is the genomic position. **value** is the enrichment.
 # Output File Format
 ## den_dtp
+den_dtp is a tsv file storing the density and DisTP. It formatted as
+```
+chr start end index is_valid x_loc y_loc z_loc density DisTP
+```
 ## hist
