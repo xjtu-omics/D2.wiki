@@ -44,9 +44,15 @@ python D3.py marks <mark_dir> <index_file> <out_file>
 ```
 **D3.py enrich** plotted the enrichments of markers **individually**. It will output every enrichment in figures into output.
 ```
-python D3.py enrich <hist_file> <mark_idx_file> <output>
+python D3.py enrich [options] <hist_file> <mark_idx_file> <output>
+Options:
+  -t Str         Tissue name. default: empty 
+  -v Float       Vmax and Vmin. default: 1.5
 ```
-**D3.py hiera** ranks the matrix bins (states) by **hierarchy cluster**. It will output three figures, the hierarchy result, the ranks at density-DisTP matrix and a cluster at density-DisTP matrix of four clusters. Nonetheless, 
+**D3.py hiera** ranks the matrix bins (states) by **hierarchy cluster**. It will output three figures, the hierarchy result, the ranks at density-DisTP matrix and a cluster at density-DisTP matrix of four clusters. Nonetheless, the rank here sometimes is flipped. Use -f to flip it back.
 ```
-python D3.py hiera <hist_file> <mark_idx_file> <output>
+python D3.py hiera [options] <hist_file> <mark_idx_file> <output>
+Options:
+  -v Float       Vmax and Vmin. default: 2 
+  -f Flip        Either flip the ranking result. default: False
 ```
