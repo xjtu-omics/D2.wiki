@@ -12,7 +12,7 @@ chr start end index
 ```
 **chr** is the chromosome. **start, end** is the genomic position. **index** is the index for genomic bins. This file can be created using **bedtools*, as followed
 ```
-bedtools makewindows -g REF/GENOME/PATH -w RESOLUTION | awk 'BEGIN{i=0}{print $1, $2, $3, i; i+=1}' > OUT_FILE
+bedtools makewindows -g REF/GENOME/PATH -w RESOLUTION | awk -v OFS="\t" 'BEGIN{i=0}{print $1, $2, $3, i; i+=1}' > OUT_FILE
 ```
 ## Genetic Marker File
 
