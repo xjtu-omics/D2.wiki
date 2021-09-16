@@ -14,7 +14,7 @@ chr start end index
 ```
 bedtools makewindows -g REF/GENOME/PATH -w RESOLUTION | awk -v OFS="\t" 'BEGIN{i=0}{print $1, $2, $3, i; i+=1}' > OUT_FILE
 ```
-## Genetic Marker File
+## Marker File
 
 # Output File Format
 ## den_dtp
