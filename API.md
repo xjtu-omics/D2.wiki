@@ -1,7 +1,7 @@
 This page tells the basic usage of all D3 scripts. Notworthy, Output parameter in all APIs wanted a output prefix, while Out_file wanted a complete file name, including the file extension.
 # Compute DNA Density and DisTP
 ## D3
-**D3.py D3** compute the **DNA density and DisTP** of a **single** 3dg file. This scripts will output a bed-like file (den_dtp file) storing density and DisTP, and also a serials of scatter plots for manaully checking.
+**D3.py D3** compute the **DNA density and DisTP** of a **single** [3dg file](https://github.com/xjtu-omics/D3/wiki/File-Format#3dg-file). This scripts will output a [bed-like file (den_dtp file)](https://github.com/xjtu-omics/D3/wiki/File-Format#den_dtp) storing density and DisTP, and also a serials of scatter plots for manaully checking.
   ```
   python D3.py D3 [options] <3dg_file> <index_file> <output>
   Options:
