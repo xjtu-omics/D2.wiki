@@ -38,7 +38,7 @@ Options:
   -f STR         Figure output. default: None.
 ```
 # Marker Enrichment
-**D3.py marks** indexes and concatenates the markers.    
+**D3.py marks** indexes and concatenates the markers. Markers should be in type of **bed file**. Please put all the interested markers in the **mark_dir** directory. Make sure **the markers genome is same as index_file**. The out_file will be a concatenated files of all the inputted markers.
 ```
 python D3.py marks <mark_dir> <index_file> <out_file>
 ```
