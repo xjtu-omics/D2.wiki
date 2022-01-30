@@ -26,3 +26,10 @@ python D2.py marks <mark_dir> <index_file> <out_file>
 python D2.py enrich <hist_file> <mark_idx_file> <output>
 python D2.py hiera <hist_file> <mark_idx_file> <output>
 ```
+## Gene Enrichment & activation index
+**D2.py gene** computed the fold changes of selected genomic regions (e.g., active genes) on D2 plot.    
+**D2.py act** computed the activation index.
+```
+python D2.py gene <hist_file> <mark_idx_file> <gene_file> <out_file>
+python D2.py act <hist_file> <out_file>
+```
