@@ -28,4 +28,4 @@ chr start end index is_valid x_loc y_loc z_loc density DisTP
 ```
 **chr** is the chromosome. **start, end** is the genomic position. **is_valid** denoted if the bin is valid, same as inputted is_valid. **x_loc, y_loc, z_loc** is the spatial index for bin (see Methods from paper).
 ## hist
-After [D3 map](https://github.com/xjtu-omics/D3/wiki/API#map), we puts the bins on density-DisTP matrix. The matrix is two-dimensional, with density on x-axis and DisTP on y-axis. For efficiently storing, we use np.reshape to reshape the matrix to one-dimensional and output to hist file. The first two lines in hist file denote the x axis and y axis of matrix. The third line shows the header for the rest of lines. 
+After [D2 map](https://github.com/xjtu-omics/D2/wiki/API#map), we puts the bins on density-DisTP matrix. The matrix is two-dimensional, with density on x-axis and DisTP on y-axis. For efficiently storing, we use np.reshape to reshape the matrix to one-dimensional and output to hist file. The first two lines in hist file denote the x axis and y axis of matrix. The third line shows the header for the rest of lines. 
